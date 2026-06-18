@@ -6,9 +6,10 @@ var total = 0;
 
 // Each time we call add, we want to add x to our total
 function add (x) {
- var total = total + x;
+ total = total + x; // bug of create local var
   
 }
+
 
 add(3);
 add(4);
